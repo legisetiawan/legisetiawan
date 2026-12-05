@@ -16,8 +16,8 @@ Saya membuat aplikasi Android yang rapi dan membantu membaca datanya.
 | [Nama proyek data](link-repo) | [Analisis apa, hasilnya apa] | Python, [dll] |
 
 ## 📫 Kontak
-- Email: [email kamu]
-- LinkedIn: [link]
+- Email: [legi.setiawan@gmail.com]
+- LinkedIn: [https://www.linkedin.com/in/legi-setiawan-48b92318b/]
 - Codester & source code: [<a href="https://www.codester.com/items/77316/invoiceku-android-invoice-app?ref=legisetiawan" target="_blank">View this product on Codester</a>]
 
 Terbuka untuk kerja penuh waktu, remote, maupun proyek freelance.
