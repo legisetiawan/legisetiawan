@@ -18,6 +18,6 @@ Saya membuat aplikasi Android yang rapi dan membantu membaca datanya.
 ## 📫 Kontak
 - Email: [email kamu]
 - LinkedIn: [link]
-- Karya & source code: [link Karyakarsa]
+- Codester & source code: [<a href="https://www.codester.com/items/77316/invoiceku-android-invoice-app?ref=legisetiawan" target="_blank">View this product on Codester</a>]
 
 Terbuka untuk kerja penuh waktu, remote, maupun proyek freelance.
